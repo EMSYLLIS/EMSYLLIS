@@ -312,4 +312,28 @@ body.member-workspace .site-footer{background:#061321;border-top:1px solid #1d34
  .support-detail-category-grid h3,.support-detail-feature-grid h3{margin-top:18px}
 }
 
-@import url('./emsyllis-identity-v2.css?v=20261201-v2');
+
+/* EMSYLLIS Identity v2 — institutional technology group */
+:root{--em2-ink:#101f35;--em2-blue:#244f78;--em2-cyan:#287f91;--em2-gold:#b58b55;--em2-paper:#f4f6f8;--em2-line:#dce3eb}
+body{background:var(--em2-paper);color:var(--em2-ink)}
+.site-header{background:#f9fbfdf0!important;border-bottom:1px solid #dfe6ee!important;box-shadow:0 8px 30px #10243a08}
+.brand{letter-spacing:.16em}
+.hero,.ih-hero{isolation:isolate;position:relative;overflow:hidden}
+.ih-hero{background:radial-gradient(ellipse at 82% 20%,#d7e6ef 0,transparent 36%),linear-gradient(120deg,#f9fbfd,#eaf0f5 60%,#f4f6f8)!important}
+.ih-hero:after{content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;max-width:760px;max-height:760px;border:1px solid #244f781c;border-radius:50%;box-shadow:0 0 0 36px #244f7808,0 0 0 84px #244f7806;pointer-events:none;animation:emOrbit 44s linear infinite}
+.ih-hero-copy,.ih-hero-main{position:relative;z-index:1}
+.ih-eyebrow,.ih-overline{letter-spacing:.2em!important;color:var(--em2-blue)!important}
+.ih-hero h1{color:#10233b!important}
+.ih-hero h1 span{color:#2b668f!important}
+.ih-button{transition:transform .22s ease,box-shadow .22s ease,background .22s ease!important}
+.ih-button:hover{transform:translateY(-3px)!important;box-shadow:0 14px 32px #183b5d20!important}
+.ih-button-dark{background:linear-gradient(120deg,#183b5d,#2b668f)!important}
+.ih-project-card,.project-card,.info-card,.focus-card{border:1px solid #dce4ec!important;box-shadow:0 14px 42px #10243a0a!important;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease!important}
+.ih-project-card:hover,.project-card:hover,.info-card:hover,.focus-card:hover{transform:translateY(-5px)!important;box-shadow:0 22px 55px #10243a15!important;border-color:#a9bdcf!important}
+.ih-project-card:after,.project-card:after{border-color:#2b668f22!important}
+.ih-contact{background:linear-gradient(120deg,#132a43,#1e4968)!important;color:#f4f8fc!important}
+.ih-contact h2,.ih-contact p,.ih-contact span{color:#f4f8fc!important}
+.ih-support-home{background:#e9eff4!important}
+.site-footer{background:#f9fbfd!important}
+@keyframes emOrbit{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
