@@ -47,6 +47,8 @@ async function feed(el) {
   } catch (e) { el.innerHTML = '<p role="alert">' + T.fail + '</p>'; console.error('[EMSYLLIS feed]', e); }
 }
 
+async function divisions(el){try{const d=await load('projects.json');el.innerHTML=d.projects.map(p=>'<a class="cp-div" href="'+esc(safeUrl(p.url))+'" target="_blank" rel="noopener noreferrer"><small>'+esc(p.code)+' · '+esc(p.area[lang])+'</small><h3>'+esc(p.name)+'</h3><span class="cp-badge '+esc(p.status)+'">'+esc(d.statuses[p.status][lang])+'</span><p>'+esc(p.summary[lang])+'</p><b>'+T.open+' ↗</b></a>').join('');}catch(e){el.innerHTML='<p role="alert">'+T.fail+'</p>';}}
+document.querySelectorAll('#cp-divisions').forEach(divisions);
 document.querySelectorAll('[data-atlas]').forEach(atlas);
 document.querySelectorAll('[data-feed]').forEach(feed);
 })();

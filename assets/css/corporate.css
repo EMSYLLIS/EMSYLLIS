@@ -1,0 +1,45 @@
+/* EMSYLLIS group home — corporate identity (scoped to body.corp) */
+body.corp{--c-bg:#060d18;--c-bg2:#0b1626;--c-card:#0f1d31;--c-line:#1f3350;--c-ink:#eaf1fa;--c-mut:#9db0c7;--c-gold:#d3a867;--c-blue:#5d93d6;background:var(--c-bg);color:var(--c-ink)}
+body.corp .site-header{background:rgba(6,13,24,.88);border-bottom:1px solid var(--c-line);backdrop-filter:blur(10px)}
+body.corp .site-header a,body.corp .site-header span,body.corp .site-header small{color:var(--c-ink)}
+body.corp .site-header small{color:var(--c-mut)}
+body.corp a:focus-visible,body.corp button:focus-visible{outline:2px solid var(--c-gold);outline-offset:3px}
+.cp-wrap{max-width:1200px;margin:auto;padding:0 24px}
+.cp-hero{position:relative;overflow:hidden;padding:110px 0 80px;background:radial-gradient(ellipse at 80% 0,#16345e 0,transparent 55%),linear-gradient(#060d18,#08121f)}
+.cp-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(#000,transparent 85%)}
+.cp-hero .cp-wrap{position:relative}
+.cp-eyebrow{font:600 12px/1 ui-monospace,monospace;letter-spacing:.24em;color:var(--c-gold);text-transform:uppercase}
+.cp-hero h1{font-size:clamp(40px,6.4vw,84px);line-height:1.02;letter-spacing:-.045em;margin:20px 0;max-width:900px}
+.cp-hero h1 em{font-style:normal;color:var(--c-gold)}
+.cp-lead{font-size:19px;line-height:1.65;color:var(--c-mut);max-width:680px}
+.cp-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cp-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid var(--c-line);color:var(--c-ink)}
+.cp-btn.primary{background:var(--c-gold);color:#1b1305;border-color:var(--c-gold)}
+.cp-btn:hover{transform:translateY(-2px)}
+.cp-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:70px;background:var(--c-line);border:1px solid var(--c-line);border-radius:14px;overflow:hidden}
+.cp-facts div{background:var(--c-bg2);padding:22px}
+.cp-facts strong{display:block;font-size:34px;letter-spacing:-.03em}
+.cp-facts span{color:var(--c-mut);font-size:13.5px}
+.cp-sec{padding:84px 0;border-top:1px solid var(--c-line)}
+.cp-sec h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.035em;margin:12px 0 14px}
+.cp-sec>.cp-wrap>p.cp-lead{margin-top:0}
+.cp-divisions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:36px}
+.cp-div{display:flex;flex-direction:column;gap:10px;padding:26px;background:var(--c-card);border:1px solid var(--c-line);border-radius:16px;color:inherit;text-decoration:none;transition:.2s}
+.cp-div:hover{border-color:var(--c-gold);transform:translateY(-3px)}
+.cp-div small{font:600 11px ui-monospace,monospace;letter-spacing:.14em;color:var(--c-mut)}
+.cp-div h3{margin:0;font-size:26px}
+.cp-div p{margin:0;color:var(--c-mut);line-height:1.6;font-size:15px}
+.cp-badge{align-self:flex-start;font-size:11.5px;padding:5px 11px;border-radius:99px;border:1px solid var(--c-line);color:var(--c-blue)}
+.cp-badge.research{color:var(--c-gold)}.cp-badge.supported{color:#6fd1a2}
+.cp-div b{margin-top:auto;color:var(--c-gold);font-size:14px}
+.cp-gov{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.cp-gov article{padding:26px;border:1px solid var(--c-line);border-radius:16px;background:var(--c-bg2)}
+.cp-gov h3{margin:0 0 8px}.cp-gov p,.cp-gov li{color:var(--c-mut);line-height:1.6}.cp-gov ul{padding-left:18px;margin:0}
+.cp-timeline .feed li{border-color:var(--c-line)}.cp-timeline .feed time,.cp-timeline .feed p{color:var(--c-mut)}
+.cp-cta{text-align:center;background:linear-gradient(135deg,#0f2542,#0b1626)}
+@media(max-width:760px){.cp-facts{grid-template-columns:1fr 1fr}.cp-gov{grid-template-columns:1fr}.cp-hero{padding:70px 0 50px}}
+@media(prefers-reduced-motion:reduce){.cp-btn,.cp-div{transition:none}}
+body.corp h1,body.corp h2,body.corp h3,body.corp strong{color:var(--c-ink)}
+body.corp .cp-hero h1 em{color:var(--c-gold)}
+body.corp .cp-btn.primary{color:#1b1305}
+body.corp .cp-div h3{color:var(--c-ink)}
