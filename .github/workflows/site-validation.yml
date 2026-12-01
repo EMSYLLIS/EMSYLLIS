@@ -1,0 +1,23 @@
+name: EMSYLLIS website validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate local page and asset references
+        run: python scripts/validate_site.py
+      - name: Check JavaScript syntax
+        run: |
+          set -euo pipefail
+          find assets/js cloud -type f -name '*.js' -print0 | while IFS= read -r -d '' file; do
+            node --check "$file"
+          done
