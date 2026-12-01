@@ -1,0 +1,26 @@
+/* EMSYLLIS shared corporate system — all public and account pages */
+:root{--em-ink:#14233b;--em-muted:#64748b;--em-blue:#2457b7;--em-line:#e3eaf2;--em-paper:#fff;--em-soft:#f5f8fc}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{color:var(--em-ink);font-family:Inter,Manrope,ui-sans-serif,system-ui,sans-serif;line-height:1.7}
+.site-header{background:rgba(255,255,255,.94)!important;border-bottom:1px solid var(--em-line)!important;box-shadow:0 5px 24px rgba(22,43,67,.045)!important;backdrop-filter:blur(18px)}
+.nav-inner{min-height:76px}
+.brand{color:#14233b!important;letter-spacing:.12em}
+.nav-links{color:#52647b!important}
+.nav-links a:hover,.nav-links a.active{color:var(--em-blue)!important}
+.menu-toggle{border-radius:10px!important;border-color:#dce5ef!important}
+.page-hero{background:linear-gradient(125deg,#fff,#f1f5fb)!important;border-bottom:1px solid var(--em-line)!important;padding:clamp(68px,9vw,116px) 0 62px!important}
+.page-hero h1{font-size:clamp(40px,6vw,70px)!important;line-height:1.06!important;letter-spacing:-.055em!important;color:#14233b!important}
+.page-hero h1 span{color:#315fbe!important}
+.page-hero p{max-width:760px!important;color:#5f7087!important;font-size:clamp(16px,1.8vw,19px)!important;line-height:1.8!important}
+.eyebrow{color:#315ba7!important;letter-spacing:.15em!important}
+.content{padding-top:clamp(42px,6vw,76px)!important;padding-bottom:clamp(58px,7vw,90px)!important}
+.content h2,.content h3{color:#172a45!important;letter-spacing:-.035em}
+.content p,.content li{color:#52647b;line-height:1.85}
+.content a:not(.btn){color:#2457b7;text-decoration:underline;text-decoration-color:#b9cbe5;text-underline-offset:3px}
+.info,.card,.project-card,.focus-card,.panel,.account-card{border:1px solid var(--em-line)!important;border-radius:16px!important;background:#fff!important;box-shadow:0 12px 34px rgba(22,43,67,.055)!important}
+input,select,textarea{background:#fff!important;color:#172a45!important;border:1px solid #cbd6e4!important;border-radius:10px!important;min-height:42px}
+button,.btn{border-radius:10px!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #80a9e7!important;outline-offset:3px!important}
+footer,.site-footer{background:#f5f8fc!important;color:#64748b!important;border-top:1px solid var(--em-line)!important}
+@media(max-width:760px){.wrap{width:min(100% - 36px,var(--max,1200px))!important}.site-header{height:auto;min-height:68px}.nav-inner{width:calc(100% - 32px)}.nav-links{gap:14px}.hero{grid-template-columns:1fr!important;min-height:0!important;padding:52px 0!important}.hero h1{font-size:clamp(42px,12vw,62px)!important}.hero-art{height:300px!important}.section{padding:64px 0!important}.focus-grid,.project-grid{grid-template-columns:1fr!important}.section-head{align-items:flex-start!important;flex-direction:column!important}.hero-actions{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

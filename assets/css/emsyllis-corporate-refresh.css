@@ -1,0 +1,38 @@
+/* EMSYLLIS corporate refresh — white-first, accessible, responsive */
+:root{--em-ink:#14233b;--em-muted:#64748b;--em-blue:#2457d6;--em-line:#e4eaf2;--em-paper:#fff;--em-soft:#f5f8fc}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body.institutional-home{background:#fff!important;color:var(--em-ink)!important;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.institutional-home main{background:#fff}
+.institutional-home .ih-hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#fff 0%,#f7f9fd 58%,#eef3fb 100%)!important;color:var(--em-ink)!important;min-height:640px}
+.institutional-home .ih-hero:before{content:"";position:absolute;inset:0 0 0 52%;pointer-events:none;background:radial-gradient(ellipse at 60% 45%,rgba(51,103,214,.12),transparent 58%)}
+.institutional-home .ih-hero-texture{opacity:.12!important}
+.institutional-home .ih-hero-main{position:relative;z-index:1;max-width:1240px;padding-top:clamp(64px,9vw,120px);padding-bottom:70px;gap:clamp(30px,5vw,76px)}
+.institutional-home .ih-eyebrow,.institutional-home .ih-kicker,.institutional-home .ih-overline{color:#315ba7!important;letter-spacing:.13em}
+.institutional-home .ih-hero h1{color:#14233b!important;font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.055em;font-weight:760}
+.institutional-home .ih-hero h1 em{color:#315fbe!important;font-style:normal}
+.institutional-home .ih-hero-lead{color:#33445d!important;font-size:clamp(18px,2vw,21px);line-height:1.7;max-width:650px}
+.institutional-home .ih-hero-detail{color:#65748a!important;line-height:1.8}
+.institutional-home .ih-button-light{background:#1e4fb5!important;color:#fff!important;border:1px solid #1e4fb5!important;box-shadow:0 12px 28px #1e4fb522}
+.institutional-home .ih-button-line{color:#1c3152!important;border-color:#cbd5e1!important;background:#ffffffb8!important}
+.institutional-home .ih-art-frame{border:1px solid #dce5f1!important;border-radius:28px!important;box-shadow:0 28px 80px #19345b18!important;background:#fff!important}
+.institutional-home .ih-art-label{background:#fff!important;color:#172944!important;border:1px solid #e2e8f0!important;box-shadow:0 12px 35px #19345b15!important}
+.institutional-home .ih-art-label small,.institutional-home .ih-art-coordinate{color:#718096!important}
+.institutional-home .ih-hero-foot{color:#718096!important;border-top:1px solid #dfe6ef!important}
+.institutional-home .ih-intro,.institutional-home .ih-areas{background:#fff!important;color:var(--em-ink)!important}
+.institutional-home .ih-intro h2,.institutional-home .ih-areas h2,.institutional-home .ih-portfolio h2{color:#14233b!important;letter-spacing:-.035em}
+.institutional-home .ih-intro p,.institutional-home .ih-areas p,.institutional-home .ih-portfolio-head p{color:#607087!important}
+.institutional-home .ih-area-row{border-top:1px solid #e4eaf2!important}
+.institutional-home .ih-area-number,.institutional-home .ih-area-side{color:#718096!important}
+.institutional-home .ih-area-icon{background:#f1f5fb!important;color:#2857aa!important;border:1px solid #e2e9f3!important}
+.institutional-home .ih-tags span{background:#f3f6fb!important;color:#53657d!important;border:1px solid #e5ebf3!important}
+.institutional-home .ih-portfolio{background:#f5f8fc!important;color:var(--em-ink)!important}
+.institutional-home .ih-project{background:#fff!important;border:1px solid #e1e8f1!important;border-radius:20px!important;box-shadow:0 14px 36px #1b35520b!important;overflow:hidden}
+.institutional-home .ih-project-copy h3{color:#182b48!important}
+.institutional-home .ih-project-copy p{color:#64748b!important}
+.institutional-home .ih-project-image{background:#eaf0f8!important}
+.institutional-home .ih-inline-link{color:#2457b7!important}
+.institutional-home .ih-support-home{background:#fff!important;color:#172944!important}
+.institutional-home .ih-support-home p{color:#64748b!important}
+.institutional-home a:focus-visible,.institutional-home button:focus-visible{outline:3px solid #6a9cff!important;outline-offset:3px}
+@media(max-width:760px){.institutional-home .ih-hero{min-height:0}.institutional-home .ih-hero-main{padding:58px 22px 42px}.institutional-home .ih-hero-foot{display:none}.institutional-home .ih-project-grid{grid-template-columns:1fr!important}}
+@media(prefers-reduced-motion:reduce){.institutional-home *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
