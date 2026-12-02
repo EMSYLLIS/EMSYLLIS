@@ -1,0 +1,52 @@
+/* EMSYLLIS — INSTITUTIONAL TECHNOLOGY GROUP / v3 */
+:root{--em-ink:#14263b;--em-muted:#607186;--em-blue:#244c70;--em-gold:#b58a51;--em-paper:#f6f5f1;--em-line:#e2e0d9}
+html{background:var(--em-paper);scroll-behavior:smooth}
+body{background:var(--em-paper)!important;color:var(--em-ink)!important;font-family:Inter,"Helvetica Neue",Arial,sans-serif!important;line-height:1.7}
+h1,h2,h3,h4{color:#14263b!important;letter-spacing:-.045em}
+p{color:#617185}
+.site-header{background:#f8f7f3ed!important;border-bottom:1px solid #deded6!important;backdrop-filter:blur(18px);box-shadow:0 8px 30px #14263b08}
+.nav-inner{max-width:1320px!important}
+.brand{color:#172d45!important;letter-spacing:.18em!important}
+.brand small{color:#7d8b98!important}
+.nav-links a{color:#41546a!important;font-size:12px!important;letter-spacing:.04em}
+.nav-links a:hover,.nav-links a.active{color:#a37a43!important}
+.hero,.ih-hero{position:relative;isolation:isolate;overflow:hidden}
+.ih-hero{background:linear-gradient(115deg,#f7f7f3 0%,#edf1f2 52%,#e8edf0 100%)!important}
+.ih-hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,transparent 0 62%,#244c7008 62% 62.1%,transparent 62.1%),linear-gradient(0deg,transparent 0 79%,#244c7008 79% 79.1%,transparent 79.1%);background-size:100% 100%;pointer-events:none}
+.ih-hero:after{content:"";position:absolute;z-index:-1;right:-12%;top:-38%;width:min(66vw,880px);aspect-ratio:1;border:1px solid #244c7024;border-radius:50%;box-shadow:0 0 0 38px #244c7008,0 0 0 92px #244c7006;animation:em-rotation 70s linear infinite}
+.ih-hero-main,.ih-hero-copy,.ih-hero-art{position:relative;z-index:1}
+.ih-eyebrow,.ih-overline{color:#87643b!important;letter-spacing:.2em!important;font-weight:800}
+.ih-hero h1{color:#14263b!important;font-size:clamp(48px,6.4vw,84px)!important;line-height:1.02!important;letter-spacing:-.065em!important}
+.ih-hero h1 em,.ih-portfolio h2 em,.ih-method h2 em{color:#416d8c!important}
+.ih-hero-lead{color:#30485f!important;font-size:18px!important;line-height:1.8!important}
+.ih-hero-detail{color:#657589!important}
+.ih-button{border-radius:3px!important;letter-spacing:.05em;transition:transform .2s,background .2s,box-shadow .2s}
+.ih-button-light,.ih-button-dark{background:#173653!important;color:#fff!important;border:1px solid #173653!important}
+.ih-button-line{color:#294761!important;border:1px solid #aebdca!important;background:#ffffff70!important}
+.ih-button:hover{transform:translateY(-3px);box-shadow:0 14px 30px #183b5d20}
+.ih-hero-foot{border-top:1px solid #cbd4d8!important;color:#718092!important;letter-spacing:.16em}
+.ih-intro,.ih-areas,.ih-method{background:#f7f6f2!important}
+.ih-intro-heading h2,.ih-portfolio-head h2,.ih-method h2{color:#172b42!important;font-size:clamp(36px,4.8vw,62px)!important;line-height:1.08!important}
+.ih-intro-body p,.ih-method-copy p{color:#5d6e80!important;line-height:1.9!important}
+.ih-area-row{border-top:1px solid #d9dedf!important}
+.ih-area-number,.ih-area-side{color:#8b9aaa!important}
+.ih-area-icon{color:#a37b48!important}
+.ih-area-main h3{color:#1b334c!important}
+.ih-tags span{border:1px solid #d7dce0!important;color:#667b8e!important;background:#fff9!important}
+.ih-portfolio{background:#10283e!important;color:#f5f7f8!important}
+.ih-portfolio h2,.ih-portfolio h3{color:#f6f8fa!important}
+.ih-portfolio p{color:#b8c6d0!important}
+.ih-portfolio .ih-overline{color:#c5a678!important}
+.ih-project{background:#18344c!important;border:1px solid #345067!important;transition:transform .25s,border-color .25s,box-shadow .25s}
+.ih-project:hover{transform:translateY(-5px);border-color:#c4a477!important;box-shadow:0 24px 55px #0004}
+.ih-project-link,.ih-portfolio-bottom a{color:#e2c398!important}
+.ih-method-art{background:#e9eceb!important}
+.ih-method-stamp{background:#173653!important;color:#fff!important}
+.ih-contact,.contact-band{background:#173653!important;color:#fff!important}
+.ih-contact h2,.contact-band h2,.ih-contact p,.contact-band p{color:#f4f7fa!important}
+.site-footer{background:#0f263b!important;color:#dbe4e9!important}
+.site-footer p,.site-footer a,.footer-col a{color:#b6c4cf!important}
+.site-footer a:hover{color:#e2c398!important}
+.focus-card,.project-card,.info-card{background:#fff!important;border:1px solid #e0e3e2!important;box-shadow:0 12px 36px #172b4209!important}
+@keyframes em-rotation{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
