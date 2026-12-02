@@ -1,0 +1,54 @@
+{
+  "statuses": {
+    "research": { "tr": "Araştırma", "en": "Research", "glyph": "research", "tr_desc": "Kamuya açık kullanılabilir ürün yok; çalışma ve deney aşaması.", "en_desc": "No usable public product; study and experimentation stage." },
+    "early": { "tr": "Herkese açık · erken sürüm", "en": "Public · early release", "glyph": "early", "tr_desc": "Adresi herkese açık ve denenebilir; hâlâ gelişiyor, eksik ve hatalı yönleri olabilir. Üretim düzeyinde güvence verilmez.", "en_desc": "Publicly reachable and usable but still evolving; expect gaps and bugs. No production-grade guarantees." },
+    "supported": { "tr": "Desteklenen topluluk projesi", "en": "Supported community project", "glyph": "supported", "tr_desc": "EMSYLLIS'in desteklediği veya hediye ettiği, bağımsız yürütülen proje.", "en_desc": "A project EMSYLLIS supported or gifted, operated independently." }
+  },
+  "projects": [
+    {
+      "id": "aethrion", "code": "EMS-01", "name": "AETHRION", "status": "early",
+      "url": "https://aethrion.dev/", "host": "aethrion.dev", "page": "/projects/aethrion.html",
+      "area": { "tr": "Yapay zekâ ve üretkenlik", "en": "AI and productivity" },
+      "summary": { "tr": "Tarayıcıda çalışan yapay zekâ ve üretkenlik ekosistemi: sohbet asistanı, görev planlama modu, araç ve model kataloğu, geliştirici ve yaratıcı araçlar.", "en": "A browser-based AI and productivity ecosystem: chat assistant, task-planning mode, tools and model catalogue, developer and creative tools." },
+      "exists": { "tr": ["Herkese açık web uygulaması (aethrion.dev)", "Türkçe öncelikli arayüz, masaüstü ve mobil düzen", "Kendi hesap sistemi (EMSYLLIS hesabından ayrı)"], "en": ["Public web app (aethrion.dev)", "Turkish-first interface, desktop and mobile layouts", "Its own account system (separate from the EMSYLLIS account)"] },
+      "limits": { "tr": ["Gelişmeye devam eden bir üründür; her özellik olgun değildir.", "AETHRION-LLM yayımlanmış bir model değildir; AETHRION özelliklerinin AETHRION-LLM ile çalıştığı iddia edilmez.", "AETHRION, TdevKuantum ile aynı proje değildir."], "en": ["A continuously evolving product; not every feature is mature.", "AETHRION-LLM is not a released model; AETHRION features are not claimed to run on AETHRION-LLM.", "AETHRION is not the same project as TdevKuantum."] },
+      "tags": ["AI", "Web", "Productivity"], "reviewed": "2026-12-01"
+    },
+    {
+      "id": "sentrix", "code": "EMS-02", "name": "SENTRIX", "status": "early",
+      "url": "https://sentrix-security.vercel.app/", "host": "sentrix-security.vercel.app", "page": "/projects/sentrix.html",
+      "area": { "tr": "Dijital güven ve alan adı doğrulama", "en": "Digital trust and domain verification" },
+      "summary": { "tr": "Sahibi olduğun veya yönetmeye yetkili olduğun dijital varlıklar için savunma odaklı güvenlik çalışma alanı: alan adı sahipliği doğrulama ve GitHub depo yetkisi kontrolü.", "en": "A defensive security workspace for digital assets you own or are authorised to manage: domain ownership verification and GitHub repository authority checks." },
+      "exists": { "tr": ["Alan adı sahipliği için canlı HTTPS dosya kontrolü", "GitHub OAuth ile depo sahipliği/yönetici yetkisi doğrulaması", "Kendi hesap sistemi (EMSYLLIS hesabından ayrı)"], "en": ["Live HTTPS file check for domain ownership", "GitHub OAuth repository owner/admin verification", "Its own account system (separate from the EMSYLLIS account)"] },
+      "limits": { "tr": ["Zafiyet tarayıcısı çalıştırmaz; değerlendirme talepleri yalnızca kaydedilir, tarama veya puan üretilmez.", "Yalnızca yetkili olduğun varlıklar için tasarlanmıştır.", "Erken sürümdür; bağımsız bir güvenlik denetiminden geçmemiştir."], "en": ["Does not run a vulnerability scanner; assessment requests are only stored, no scan or score is produced.", "Designed only for assets you are authorised to manage.", "An early release; it has not had an independent security audit."] },
+      "tags": ["Security", "Verification"], "reviewed": "2026-12-01"
+    },
+    {
+      "id": "tdevkuantum", "code": "EMS-03", "name": "TdevKuantum", "status": "early",
+      "url": "https://tdevkuantum.vercel.app/", "host": "tdevkuantum.vercel.app", "page": "/projects/tdevkuantum.html",
+      "area": { "tr": "Eğitim ve öğrenme", "en": "Education and learning" },
+      "summary": { "tr": "TdevKuantum Akademi: sınıf düzeyine göre ders ve konu anlatımı, notlar, bilgi kartları, quizler, çalışma planları ve isteğe bağlı yapay zekâ eğitmeni sunan eğitim odaklı web uygulaması.", "en": "TdevKuantum Akademi: an education-focused web app with grade-based lessons and topic explanations, notes, flashcards, quizzes, study plans and an optional AI tutor." },
+      "exists": { "tr": ["Herkese açık web uygulaması", "Konu notları, bilgi kartları, quiz ve tekrar kayıtları", "Kendi hesap sistemi (EMSYLLIS hesabından ayrı)"], "en": ["Public web app", "Topic notes, flashcards, quizzes and revision logs", "Its own account system (separate from the EMSYLLIS account)"] },
+      "limits": { "tr": ["Bir öğrenme aracıdır; kuantum hesaplama araştırması veya kuantum donanımı sunmaz.", "İçerik kapsamı ve doğruluğu geliştirme sürecindedir; resmî müfredat yerine geçmez.", "TdevKuantum, AETHRION ile aynı proje değildir."], "en": ["A learning tool; it does not offer quantum-computing research or quantum hardware.", "Content coverage and accuracy are still being developed; it does not replace the official curriculum.", "TdevKuantum is not the same project as AETHRION."] },
+      "tags": ["Education", "Web"], "reviewed": "2026-12-01"
+    },
+    {
+      "id": "aethrion-llm", "code": "EMS-04", "name": "AETHRION-LLM", "status": "research",
+      "url": "https://github.com/turkmenmuhammedeymen-dev/AETHRION-LLM", "host": "github.com", "page": "/projects/aethrion-llm.html",
+      "area": { "tr": "Dil modeli araştırması", "en": "Language-model research" },
+      "summary": { "tr": "Sıfırdan model araştırması ve mühendisliği: veri hattı, eğitim altyapısı, değerlendirme ve yayın kapıları. Türkçe öncelikli bir model ailesi hedeflenir.", "en": "From-scratch model research and engineering: data pipeline, training infrastructure, evaluation and release gates. A Turkish-first model family is the goal." },
+      "exists": { "tr": ["Açık kaynak depo, test ve doğrulama betikleri", "Eğitim öncesi onay ve bütünlük kontrolleri", "Küçük ölçekli pilot veri kümeleri"], "en": ["Open repository with tests and verification scripts", "Pre-training approval and integrity checks", "Small-scale pilot datasets"] },
+      "limits": { "tr": ["Yayımlanmış veya tamamen eğitilmiş bir model yoktur; model manifestinde aileler hâlâ \"eğitilmemiş\" işaretlidir.", "Yazılım testlerinin geçmesi model yeteneği anlamına gelmez.", "Çok büyük ölçekli (MoE) bir mimari yalnızca uzun vadeli araştırma hedefidir, mevcut bir sonuç değildir.", "Genel kullanıma açık bir sohbet veya API ürünü yoktur."], "en": ["There is no released or fully trained model; the model manifest still marks the families as not trained.", "Passing software tests is not evidence of model capability.", "A very large-scale MoE architecture is only a long-term research goal, not a current result.", "There is no public chat or API product."] },
+      "tags": ["LLM", "Research"], "reviewed": "2026-12-01"
+    },
+    {
+      "id": "cpm-news", "code": "EMS-05", "name": "CPM NEWS", "status": "supported",
+      "url": "https://cpm-newstr.vercel.app/", "host": "cpm-newstr.vercel.app", "page": "/desteklenenler.html",
+      "area": { "tr": "Topluluk haberciliği", "en": "Community news" },
+      "summary": { "tr": "Car Parking Multiplayer Türkiye topluluğu için bağımsız, Türkçe haber ve topluluk platformu. EMSYLLIS tarafından CPM HABER.TR hesabının sahibine hediye edilmiştir.", "en": "An independent Turkish news and community platform for the Car Parking Multiplayer Turkey community, gifted by EMSYLLIS to the owner of the CPM HABER.TR account." },
+      "exists": { "tr": ["Haber akışı, kategoriler, arama ve haber detay sayfaları", "Üyelik ve topluluktan haber gönderimi"], "en": ["News feed, categories, search and article pages", "Membership and community news submissions"] },
+      "limits": { "tr": ["Car Parking Multiplayer'ın resmî sitesi veya yayın organı değildir.", "Bağımsız bir topluluk projesidir; EMSYLLIS ile ticari bir ilişkisi yoktur."], "en": ["Not the official site or publication of Car Parking Multiplayer.", "An independent community project with no commercial relationship to EMSYLLIS."] },
+      "tags": ["Community", "News"], "reviewed": "2026-12-01"
+    }
+  ]
+}
